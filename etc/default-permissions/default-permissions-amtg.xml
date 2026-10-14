@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AMTG default runtime permissions (from the Pixel default-permissions.xml).
+     Dialer/SMS/assistant apps get theirs from their roles; MindTheGapps'
+     default-permissions-google.xml already covers Clock, Photos and Restore. -->
+<exceptions>
+    <exception package="com.google.android.apps.turbo">
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false"/>
+    </exception>
+</exceptions>

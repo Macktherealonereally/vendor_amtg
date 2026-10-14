@@ -1,0 +1,14 @@
+# AMTG proprietary blobs (NOT in git). Format: dest|sha256|size|source path
+# Source: github.com/Evolution-X/vendor_gms branch bka @ 89c3940a77298c204c55a21efded92ddafb59fe9
+#         ("gms: Update from stallion CP1A.260505.005", 2026-07-29), Git LFS objects from
+#         git.evolution-x.org/Evolution-X-LFS/blobs.git. Fetch with ./fetch-blobs.sh
+product/priv-app/GoogleDialer/GoogleDialer.apk|94ed23e87af86de350428b59c93c59a9f325c2f601c27db7d2dac458abc2b53e|87960983|product/packages/privileged_apps/GoogleDialer/GoogleDialer.apk
+product/priv-app/PrebuiltBugle/PrebuiltBugle.apk|29bb062d7af62f5b0371ae1e18b7e596ac8f7f197e1c40cd61dc184f0cee48ba|161309196|product/packages/privileged_apps/PrebuiltBugle/PrebuiltBugle.apk
+product/priv-app/PrebuiltDeskClockGoogle/PrebuiltDeskClockGoogle.apk|7722805d3b642072b3500d3d5b3b9a56d908a66b632ccedca79013c914515df3|16947496|product/packages/privileged_apps/PrebuiltDeskClockGoogle_76008261/PrebuiltDeskClockGoogle_76008261.apk
+product/priv-app/DevicePersonalizationPrebuiltPixel/DevicePersonalizationPrebuiltPixel.apk|d10370f28de291b45f2e0e25d3bd7021bb739ec12d10273fc19b64f49861b82a|106545271|product/packages/privileged_apps/DevicePersonalizationAiAiPrebuiltPixel2025/DevicePersonalizationAiAiPrebuiltPixel2025.apk
+product/priv-app/DeviceIntelligenceNetworkPrebuilt/DeviceIntelligenceNetworkPrebuilt.apk|4e7a337c76ab3acb29a69969f4847a93935e18f6a338fe921720aac99ee8e5c3|30674946|product/packages/privileged_apps/DeviceIntelligenceNetworkPrebuiltAstrea/DeviceIntelligenceNetworkPrebuiltAstrea.apk
+product/priv-app/TurboPrebuilt/TurboPrebuilt.apk|00c8e8899d2c5a8f4822e45eee389a3b2bcc2ceb0679679f9c0567c57280cfa1|13298806|product/packages/privileged_apps/TurboPrebuilt/TurboPrebuilt.apk
+product/app/GoogleContacts/GoogleContacts.apk|d73cb0650c67c006af2f1a86e8d2f0f44c1ad3f60365da12779c908f9bfb563f|33047939|product/packages/apps/GoogleContacts/GoogleContacts.apk
+product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk|c3f199561f557e2767acbc24276bd36520746736b2b140b1a29821bb1308020b|87437104|product/packages/apps/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk
+product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk|f7fa2f1d71ab5d8bee34455a8005dc5b3169a5e14cf0e59c66c5283b2d16672e|43116693|product/packages/apps/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk
+product/app/Photos/Photos.apk|3d9f6fe21839df25430aff4218e79238039a3bb7ce312dfafff21fafcfa35f97|162305599|product/packages/apps/Photos/Photos.apk

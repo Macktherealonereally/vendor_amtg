@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AMTG framework defaults: Google apps as default role holders and Android
+     System Intelligence (com.google.android.as) as the on-device intelligence
+     provider, like on Pixel. Camera-based (attention, rotation) and Pixel
+     Launcher-only services (smartspace, search UI) are left unset. -->
+<resources>
+    <!-- Google Phone / Messages as default dialer and SMS app (Lineage's Dialer
+         stays installed as a fallback). -->
+    <string name="config_defaultDialer" translatable="false">com.google.android.dialer</string>
+    <string name="config_defaultSms" translatable="false">com.google.android.apps.messaging</string>
+    <string name="config_defaultCallScreening" translatable="false">com.google.android.dialer</string>
+
+    <!-- Android System Intelligence -->
+    <string name="config_defaultTextClassifierPackage" translatable="false">com.google.android.as</string>
+    <string name="config_defaultSystemCaptionsManagerService" translatable="false">com.google.android.as/com.google.android.apps.miphone.aiai.captions.SystemCaptionsManagerService</string>
+    <string name="config_defaultAppPredictionService" translatable="false">com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiPredictionService</string>
+    <string name="config_defaultContentCaptureService" translatable="false">com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiContentCaptureService</string>
+    <string name="config_defaultContentSuggestionsService" translatable="false">com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiContentSuggestionsService</string>
+    <string name="config_defaultTranslationService" translatable="false">com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiTranslationService</string>
+    <string name="config_systemUiIntelligence" translatable="false">com.google.android.as</string>
+    <string name="config_systemTextIntelligence" translatable="false">com.google.android.as</string>
+    <string name="config_systemVisualIntelligence" translatable="false">com.google.android.as</string>
+    <string name="config_systemAudioIntelligence" translatable="false">com.google.android.as</string>
+    <string name="config_systemAmbientAudioIntelligence" translatable="false">com.google.android.as</string>
+    <string name="config_systemNotificationIntelligence" translatable="false">com.google.android.as</string>
+</resources>

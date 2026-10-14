@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AMTG system configuration for the Pixel apps added on top of MindTheGapps.
+     Entries taken from the Pixel product sysconfig (google.xml / nexus.xml,
+     stallion CP1A.260505.005); Pixel-only features (PIXEL_EXPERIENCE etc.) are
+     deliberately NOT declared. -->
+<config>
+    <!-- Device Health Services (Turbo) only runs on devices declaring this. -->
+    <feature name="com.google.android.feature.TURBO_PRELOAD" />
+    <allow-in-power-save-except-idle package="com.google.android.apps.turbo" />
+
+    <!-- Carrier Services (RCS for Google Messages, installed from Play) must keep
+         network access to receive messages reliably. -->
+    <allow-in-power-save package="com.google.android.ims" />
+    <allow-in-data-usage-save package="com.google.android.ims" />
+
+    <!-- Google Phone may read location for emergency calls even with location off. -->
+    <allow-ignore-location-settings package="com.google.android.dialer" attributionTag="*" />
+
+    <app-link package="com.google.android.apps.photos" />
+    <app-link package="com.google.android.calendar" />
+
+    <!-- Android System Intelligence / Private Compute Services: restrict which
+         packages may bind to them, as on Pixel. -->
+    <allow-association target="com.google.android.as" allowed="com.android.bluetooth" />
+    <allow-association target="com.google.android.as" allowed="com.android.bluetooth.services" />
+    <allow-association target="com.google.android.as" allowed="com.android.phone" />
+    <allow-association target="com.google.android.as" allowed="com.android.providers.blockednumber" />
+    <allow-association target="com.google.android.as" allowed="com.android.providers.contacts" />
+    <allow-association target="com.google.android.as" allowed="com.android.providers.media" />
+    <allow-association target="com.google.android.as" allowed="com.android.providers.telephony" />
+    <allow-association target="com.google.android.as" allowed="com.android.systemui" />
+    <allow-association target="com.google.android.as" allowed="com.google.android.as.oss" />
+    <allow-association target="com.google.android.as" allowed="com.google.android.bluetooth" />
+    <allow-association target="com.google.android.as" allowed="com.google.android.bluetooth.services" />
+    <allow-association target="com.google.android.as" allowed="com.google.android.providers.media.module" />
+    <allow-association target="com.google.android.as.oss" allowed="com.google.android.aicore" />
+    <allow-association target="com.google.android.as.oss" allowed="com.google.android.apps.nexuslauncher" />
+    <allow-association target="com.google.android.as.oss" allowed="com.google.android.as" />
+    <allow-association target="com.google.android.as.oss" allowed="com.google.android.googlequicksearchbox" />
+    <allow-association target="com.google.android.as.oss" allowed="com.google.android.inputmethod.latin" />
+    <allow-association target="com.google.android.as.oss" allowed="com.google.android.safetycore" />
+</config>

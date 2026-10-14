@@ -1,0 +1,26 @@
+# vendor/amtg — "Advanced MindTheGapps" for the o1s LineageOS 23.2 build
+
+Third build variant next to NG (no GApps) and MTG (MindTheGapps minimal set).
+Enabled only with `WITH_AMTG=true` (see `device/samsung/o1s/lineage_o1s.mk`);
+NG/MTG builds never read this directory's modules (own Soong namespace).
+
+Contents
+- MindTheGapps (vendor/gapps, baklava f8cdcff) minimal set, plus its own extras:
+  Velvet (Google app), SetupWizard, GoogleRestore, SpeechServicesByGoogle,
+  MarkupGoogle_v2, Wellbeing.
+- Pixel apps from Evolution-X/vendor_gms `bka` @ 89c3940a (Pixel 'stallion'
+  CP1A.260505.005): Google Phone, Messages, Contacts, Gboard, Calendar, Clock,
+  Photos, Android System Intelligence, Private Compute Services, Device Health
+  Services. Fetch with `./fetch-blobs.sh` (sha256-pinned, see blobs.txt).
+- Overrides: Messages→messaging, Contacts→Contacts, Gboard→LatinIME,
+  Calendar→Etar, Clock→DeskClock, Photos→Glimpse. Lineage's Dialer stays.
+- `etc/`: privapp allowlist generated from the Pixel allowlist
+  (tools/gen-privapp-xml.py; ro.control_privapp_permissions=enforce would
+  otherwise abort boot), Pixel sysconfig/default-permissions subset.
+- `overlay/AmtgFrameworkOverlay`: Google Phone/Messages as default dialer/SMS,
+  ASI as text classifier, Live Caption, app prediction, content capture.
+
+Licensing: the APKs are proprietary Google software. Neither MindTheGapps nor
+Evolution X grants a licence for them; like every GApps package they are
+redistributed without one. The `proprietary/` directory is git-ignored and must
+not be pushed; only the makefiles, XMLs and scripts here are our own work.
