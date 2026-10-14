@@ -1,7 +1,8 @@
 // AMTG ("Advanced MindTheGapps") Pixel apps for the o1s LineageOS build.
 // Only visible when vendor/amtg is in PRODUCT_SOONG_NAMESPACES (amtg.mk).
 // APKs are fetched by fetch-blobs.sh (see blobs.txt); they are presigned and
-// not dexpreopted, like MindTheGapps' own prebuilts.
+// not dexpreopted, like MindTheGapps' own prebuilts. Overrides repeat what the
+// replaced Lineage app overrides itself (e.g. Etar -> Calendar).
 
 soong_namespace {
 }
@@ -46,7 +47,10 @@ android_app_import {
     },
     enforce_uses_libs: false,
     privileged: true,
-    overrides: ["DeskClock"],
+    overrides: [
+        "DeskClock",
+        "AlarmClock",
+    ],
     product_specific: true,
 }
 
@@ -130,7 +134,10 @@ android_app_import {
         enabled: false,
     },
     enforce_uses_libs: false,
-    overrides: ["Etar"],
+    overrides: [
+        "Etar",
+        "Calendar",
+    ],
     product_specific: true,
 }
 
@@ -144,7 +151,13 @@ android_app_import {
         enabled: false,
     },
     enforce_uses_libs: false,
-    overrides: ["Glimpse"],
+    overrides: [
+        "Glimpse",
+        "Gallery",
+        "Gallery2",
+        "Gallery3D",
+        "GalleryNew3D",
+    ],
     product_specific: true,
 }
 
