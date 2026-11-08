@@ -1,0 +1,8 @@
+// AMTG ships Gboard and the Lineage keyboard side by side (Mack, 2026-11-08).
+// The Lineage keyboard marks itself default in most locales; this keeps Gboard
+// as the default while the Lineage keyboard can still be enabled in Settings.
+runtime_resource_overlay {
+    name: "AmtgLatinIMENotDefault",
+    owner: "amtg",
+    product_specific: true,
+}

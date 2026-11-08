@@ -24,6 +24,7 @@ PRODUCT_PACKAGES += \
     PrebuiltBugle \
     GoogleContacts \
     LatinIMEGooglePrebuilt \
+    AmtgLatinIMENotDefault \
     CalendarGooglePrebuilt \
     PrebuiltDeskClockGoogle \
     Photos \

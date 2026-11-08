@@ -120,7 +120,7 @@ android_app_import {
         enabled: false,
     },
     enforce_uses_libs: false,
-    overrides: ["LatinIME"],
+    // No overrides: the Lineage keyboard stays as an option (overlay/LatinIMENotDefault keeps Gboard default).
     product_specific: true,
 }
 
@@ -151,8 +151,8 @@ android_app_import {
         enabled: false,
     },
     enforce_uses_libs: false,
+    // Glimpse (Lineage Gallery) is kept next to Photos (Mack, 2026-11-08).
     overrides: [
-        "Glimpse",
         "Gallery",
         "Gallery2",
         "Gallery3D",
