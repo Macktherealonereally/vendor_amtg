@@ -35,3 +35,14 @@ PRODUCT_PACKAGES += \
     default-permissions-amtg.xml \
     sysconfig-amtg.xml \
     AmtgFrameworkOverlay
+
+# Pixel Launcher as an option next to Trebuchet (Settings > Display > Home screen
+# app, takes a restart). Trebuchet stays the default and is never overridden.
+PRODUCT_PACKAGES += \
+    NexusLauncherRelease \
+    privapp-permissions-amtg-pixel-launcher.xml \
+    sysconfig-amtg-pixel-launcher.xml \
+    AmtgPixelLauncherOverlay \
+    AmtgPixelLauncherFrameworkOverlay \
+    AmtgHomeSwitch \
+    init.amtg-home.rc

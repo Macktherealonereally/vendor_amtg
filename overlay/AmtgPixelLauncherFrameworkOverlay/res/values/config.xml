@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Values as on Pixel (Evolution-X/vendor_pixel-style cnb,
+     PixelConfigOverlayCommonGMS). Only while Pixel Launcher is the home app:
+     with Trebuchet the AMTG framework config stays exactly as before. -->
+<resources>
+    <!-- Quickstep: recents, gestures and the overview come from Pixel Launcher. -->
+    <string name="config_recentsComponentName" translatable="false">com.google.android.apps.nexuslauncher/com.android.quickstep.RecentsActivity</string>
+    <string name="config_secondaryHomePackage" translatable="false">com.google.android.apps.nexuslauncher</string>
+    <!-- At a Glance and the app drawer search, served by Android System Intelligence. -->
+    <string name="config_defaultSmartspaceService" translatable="false">com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService</string>
+    <string name="config_defaultSearchUiService" translatable="false">com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSearchUiService</string>
+</resources>

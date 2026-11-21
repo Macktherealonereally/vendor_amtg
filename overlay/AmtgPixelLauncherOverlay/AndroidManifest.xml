@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pixel Launcher opens Pixel's "Wallpaper & style" app (com.google.android.apps.wallpaper),
+     which AMTG does not ship. Point it at Lineage's ThemePicker instead, like
+     vendor/lineage's Launcher3Overlay does for Trebuchet. Pixel Launcher declares no
+     <overlayable>, so a static overlay on /product may change any resource. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="org.o1s.amtg.overlay.pixellauncher">
+    <application android:hasCode="false" />
+    <overlay android:targetPackage="com.google.android.apps.nexuslauncher"
+             android:isStatic="true"
+             android:priority="100" />
+</manifest>

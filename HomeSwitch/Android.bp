@@ -1,0 +1,24 @@
+// AMTG home screen switch: Settings > Display > Home screen app picks
+// Trebuchet (Lineage) or Pixel Launcher. The choice is the property
+// persist.sys.amtg.launcher, read at boot by the static overlay
+// AmtgPixelLauncherFrameworkOverlay (recents provider), so it needs a restart.
+// System uid (platform-signed, like PerfProfiles) to set persist.sys.*, hold
+// the HOME role and enable/disable Pixel Launcher.
+android_app {
+    name: "AmtgHomeSwitch",
+    owner: "amtg",
+    defaults: ["SettingsLibDefaults"],
+
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+
+    certificate: "platform",
+    platform_apis: true,
+    system_ext_specific: true,
+
+    optimize: {
+        optimize: true,
+        proguard_flags_files: ["proguard.flags"],
+        shrink_resources: true,
+    },
+}

@@ -1,4 +1,6 @@
-# AMTG proprietary blobs (NOT in git). Format: dest|sha256|size|source path
+# AMTG proprietary blobs (NOT in git). Format: dest|sha256|size|source path[|git:<commit>]
+# Lines without a 5th field are Git LFS objects of the bka commit below. Lines with git:<commit>
+# are plain git blobs of that Evolution-X/vendor_gms commit, fetched from raw.githubusercontent.com.
 # Source: github.com/Evolution-X/vendor_gms branch bka @ 89c3940a77298c204c55a21efded92ddafb59fe9
 #         ("gms: Update from stallion CP1A.260505.005", 2026-07-29), Git LFS objects from
 #         git.evolution-x.org/Evolution-X-LFS/blobs.git. Fetch with ./fetch-blobs.sh
@@ -12,3 +14,8 @@ product/app/GoogleContacts/GoogleContacts.apk|d73cb0650c67c006af2f1a86e8d2f0f44c
 product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk|c3f199561f557e2767acbc24276bd36520746736b2b140b1a29821bb1308020b|87437104|product/packages/apps/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk
 product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk|f7fa2f1d71ab5d8bee34455a8005dc5b3169a5e14cf0e59c66c5283b2d16672e|43116693|product/packages/apps/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk
 product/app/Photos/Photos.apk|3d9f6fe21839df25430aff4218e79238039a3bb7ce312dfafff21fafcfa35f97|162305599|product/packages/apps/Photos/Photos.apk
+# Pixel Launcher: Evolution-X/vendor_gms cnb @ 3df8a3b7cfd59e3ca3d520367640bff1b823d305
+# ("gms: Update from mustang CP2A.260605.012", 2026-08-20) = the same CP2A release as our tree
+# (BUILD_ID CP2A.260605.016); Quickstep is tied to the platform release. Signer CN=nexuslauncher,
+# cert sha256 a86bdb059f28f265162d64ce6c8d9772901d227e741581d1f04a5ed132a574d0.
+product/priv-app/NexusLauncherRelease/NexusLauncherRelease.apk|19a140dff8a22fdbeb53126f0824c4dff95975311370888b6352e48fe44d323f|17335691|system_ext/packages/privileged_apps/NexusLauncherRelease/NexusLauncherRelease.apk|git:3df8a3b7cfd59e3ca3d520367640bff1b823d305

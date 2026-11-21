@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pixel Launcher home mode (AMTG). Static, so the zygote applies it before
+     PackageManagerService reads config_recentsComponentName: the recents package
+     gets its "recents" permissions (MANAGE_ACTIVITY_TASKS, STATUS_BAR_SERVICE,
+     INTERNAL_SYSTEM_WINDOW, ...) at that point, and a mutable overlay enabled
+     later would be too late. The overlay exists only while
+     persist.sys.amtg.launcher=pixel at boot (package scan and zygote both check
+     the property), so switching = set the property + reboot (AmtgHomeSwitch). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="org.o1s.amtg.overlay.pixellauncher.framework">
+    <application android:hasCode="false" />
+    <overlay android:targetPackage="android"
+             android:isStatic="true"
+             android:priority="1339"
+             android:requiredSystemPropertyName="persist.sys.amtg.launcher"
+             android:requiredSystemPropertyValue="pixel" />
+</manifest>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_switch_title">Home screen app</string>
+    <string name="home_trebuchet">Trebuchet</string>
+    <string name="home_trebuchet_summary">LineageOS launcher (default)</string>
+    <string name="home_pixel">Pixel Launcher</string>
+    <string name="home_pixel_summary">Google\'s launcher with At a Glance and the Google search bar</string>
+    <string name="home_switch_footer">Switching restarts the phone, because recent apps and navigation gestures come from the home screen app. Each launcher keeps its own home screen layout. App grid and icon shape stay under Wallpaper &amp; style.</string>
+    <string name="home_switch_confirm_title">Switch to <xliff:g id="launcher" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>?</string>
+    <string name="home_switch_confirm_message">The phone restarts now. Save your work first.</string>
+    <string name="home_switch_restart">Restart now</string>
+    <string name="home_switch_failed">Could not change the home screen app</string>
+</resources>

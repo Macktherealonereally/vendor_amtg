@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pixel Launcher entries from the Pixel product sysconfig (mustang CP2A.260605.012
+     via Evolution-X/vendor_gms cnb @ 3df8a3b7: google-hiddenapi-package-whitelist.xml,
+     preinstalled-packages-product-pixel-2017-and-newer.xml). The ASI/PCS
+     association for the launcher is already in sysconfig-amtg.xml. -->
+<config>
+    <hidden-api-whitelisted-app package="com.google.android.apps.nexuslauncher" />
+
+    <!-- Recents looks for the launcher in user 0, so install it there too. -->
+    <install-in-user-type package="com.google.android.apps.nexuslauncher">
+        <install-in user-type="SYSTEM" />
+        <install-in user-type="FULL" />
+    </install-in-user-type>
+</config>

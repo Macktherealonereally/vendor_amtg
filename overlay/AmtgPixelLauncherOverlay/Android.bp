@@ -1,0 +1,6 @@
+// Pixel Launcher: open Lineage's ThemePicker ("Wallpaper & style").
+runtime_resource_overlay {
+    name: "AmtgPixelLauncherOverlay",
+    owner: "amtg",
+    product_specific: true,
+}

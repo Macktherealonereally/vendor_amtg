@@ -161,6 +161,23 @@ android_app_import {
     product_specific: true,
 }
 
+// Pixel Launcher (CP2A, see blobs.txt). Installed next to Trebuchet, not over it:
+// AmtgHomeSwitch picks the home app, AmtgPixelLauncherFrameworkOverlay makes it the
+// recents provider while persist.sys.amtg.launcher=pixel. No overrides on purpose.
+android_app_import {
+    name: "NexusLauncherRelease",
+    owner: "amtg",
+    apk: "proprietary/product/priv-app/NexusLauncherRelease/NexusLauncherRelease.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
 prebuilt_etc {
     name: "privapp-permissions-amtg-product.xml",
     src: "etc/permissions/privapp-permissions-amtg-product.xml",
@@ -186,5 +203,26 @@ runtime_resource_overlay {
     name: "AmtgFrameworkOverlay",
     manifest: "overlay/AmtgFrameworkOverlay/AndroidManifest.xml",
     resource_dirs: ["overlay/AmtgFrameworkOverlay/res"],
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-amtg-pixel-launcher.xml",
+    src: "etc/permissions/privapp-permissions-amtg-pixel-launcher.xml",
+    relative_install_path: "permissions",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "sysconfig-amtg-pixel-launcher.xml",
+    src: "etc/sysconfig/sysconfig-amtg-pixel-launcher.xml",
+    relative_install_path: "sysconfig",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "init.amtg-home.rc",
+    src: "etc/init/init.amtg-home.rc",
+    relative_install_path: "init",
     product_specific: true,
 }

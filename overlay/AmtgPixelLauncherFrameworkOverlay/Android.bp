@@ -1,0 +1,7 @@
+// Framework config for the Pixel Launcher home mode; only installed into the
+// package scan while persist.sys.amtg.launcher=pixel (see AndroidManifest.xml).
+runtime_resource_overlay {
+    name: "AmtgPixelLauncherFrameworkOverlay",
+    owner: "amtg",
+    product_specific: true,
+}

@@ -1,0 +1,13 @@
+# AMTG home screen app switch (AmtgHomeSwitch).
+#
+# AmtgPixelLauncherFrameworkOverlay is only scanned while
+# persist.sys.amtg.launcher=pixel (requiredSystemPropertyName). The package
+# parser cache (/data/system/package_cache) does not re-check that property:
+# after switching back from Pixel Launcher, the cached parse from a Pixel boot
+# would put the overlay back into PackageManager/OverlayManager, while the
+# zygote, which re-checks it, leaves it out. Parse without the cache whenever
+# the property says "lineage" (it only gets that value by switching back; a
+# phone that never switched keeps the cache). Persistent properties are loaded
+# in post-fs-data, well before system_server starts.
+on property:persist.sys.amtg.launcher=lineage
+    setprop pm.boot.disable_package_cache true
