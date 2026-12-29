@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Transports left out of "Select backup provider". The first two are vendor/lineage's
+         own list (an overlay replaces the whole array). The last one is GoogleRestore's
+         phone-to-phone transfer: not a backup provider, and it has no label. -->
+    <string-array name="config_ignored_backup_transports" translatable="false">
+        <item>com.android.localtransport/.LocalTransport</item>
+        <item>com.google.android.gms/.backup.migrate.service.D2dTransport</item>
+        <item>com.google.android.apps.restore/.transport.BackupTransportService</item>
+    </string-array>
+</resources>

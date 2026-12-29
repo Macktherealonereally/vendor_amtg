@@ -1,0 +1,6 @@
+// Settings: values for apps that only AMTG ships.
+runtime_resource_overlay {
+    name: "AmtgSettingsOverlay",
+    owner: "amtg",
+    product_specific: true,
+}
