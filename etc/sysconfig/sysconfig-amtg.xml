@@ -39,4 +39,13 @@
     <allow-association target="com.google.android.as.oss" allowed="com.google.android.googlequicksearchbox" />
     <allow-association target="com.google.android.as.oss" allowed="com.google.android.inputmethod.latin" />
     <allow-association target="com.google.android.as.oss" allowed="com.google.android.safetycore" />
+
+    <!-- Now Playing needs Google's music model on a Pixel audio DSP. The Exynos sound trigger
+         HAL only knows hotwords, so hide the settings (Sound, Lock screen) and the setup
+         suggestion. -->
+    <component-override package="com.google.android.as">
+        <component class="com.google.intelligence.sense.ambientmusic.AmbientMusicSettingsActivity" enabled="false" />
+        <component class="com.google.intelligence.sense.ambientmusic.AmbientMusicNotificationsSettingsActivity" enabled="false" />
+        <component class="com.google.intelligence.sense.ambientmusic.AmbientMusicSetupWizardActivity" enabled="false" />
+    </component-override>
 </config>
