@@ -8,7 +8,7 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 
-/** Re-applies the home mode early in every boot (see {@link HomeSwitch#apply}). */
+/** Re-applies the home mode and the navigation hint early in every boot. */
 public class BootReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(Context context, Intent intent) {
@@ -17,6 +17,8 @@ public class BootReceiver extends BroadcastReceiver {
                 && !Intent.ACTION_BOOT_COMPLETED.equals(action)) {
             return;
         }
+        NavHint.watch(context);
+        NavHint.sync(context);
         final PendingResult result = goAsync();
         HomeSwitch.apply(context, HomeSwitch.isPixel(), false, result::finish);
     }

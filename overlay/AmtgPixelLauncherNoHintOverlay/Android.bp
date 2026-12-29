@@ -1,0 +1,7 @@
+// Pixel Launcher without the navigation hint bar. Off by default;
+// AmtgHomeSwitch (NavHint) turns it on and off with the "Navigation hint" setting.
+runtime_resource_overlay {
+    name: "AmtgPixelLauncherNoHintOverlay",
+    owner: "amtg",
+    product_specific: true,
+}

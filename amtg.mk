@@ -44,6 +44,7 @@ PRODUCT_PACKAGES += \
     privapp-permissions-amtg-pixel-launcher.xml \
     sysconfig-amtg-pixel-launcher.xml \
     AmtgPixelLauncherOverlay \
+    AmtgPixelLauncherNoHintOverlay \
     AmtgPixelLauncherFrameworkOverlay \
     AmtgHomeSwitch \
     init.amtg-home.rc
