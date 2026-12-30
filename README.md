@@ -12,8 +12,9 @@ Contents
   CP1A.260505.005): Google Phone, Messages, Contacts, Gboard, Calendar, Clock,
   Photos, Android System Intelligence, Private Compute Services, Device Health
   Services. Fetch with `./fetch-blobs.sh` (sha256-pinned, see blobs.txt).
-- Overrides: Messages→messaging, Contacts→Contacts, Gboard→LatinIME,
-  Calendar→Etar, Clock→DeskClock, Photos→Glimpse. Lineage's Dialer stays.
+- Overrides: Phone→Dialer, Messages→messaging, Contacts→Contacts,
+  Calendar→Etar, Clock→DeskClock. Lineage's Gallery (Glimpse) and keyboard
+  (LatinIME) stay next to Photos and Gboard.
 - `etc/`: privapp allowlist generated from the Pixel allowlist
   (tools/gen-privapp-xml.py; ro.control_privapp_permissions=enforce would
   otherwise abort boot), Pixel sysconfig/default-permissions subset.

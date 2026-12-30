@@ -18,6 +18,7 @@ android_app_import {
     },
     enforce_uses_libs: false,
     privileged: true,
+    overrides: ["Dialer"],
     product_specific: true,
 }
 
