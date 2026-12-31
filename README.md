@@ -1,4 +1,6 @@
-# vendor/amtg — "Advanced MindTheGapps" for the o1s LineageOS 23.2 build
+# vendor/amtg — "Advanced MindTheGapps" for the o1s LineageOS 23.2 and 24 builds
+
+> **LineageOS 24 (Android 17)** uses this repo too: see the tag [`lineage-24.0-20261229`](https://github.com/Macktherealonereally/vendor_amtg/tree/lineage-24.0-20261229). The `main` branch is the LineageOS 23.2 version.
 
 Third build variant next to NG (no GApps) and MTG (MindTheGapps minimal set).
 Enabled only with `WITH_AMTG=true` (see `device/samsung/o1s/lineage_o1s.mk`);
